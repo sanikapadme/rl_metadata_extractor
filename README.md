@@ -5,7 +5,7 @@ An AI-powered metadata extractor that supports text, transcript, and image URL i
 ## Features
 
 -  Text & transcript analysis (tags, sentiment, language, entities)
-- Image URL analysis using BLIP captioning + tagging
+-  Image URL analysis using BLIP captioning + tagging
 -  Feedback system to improve tag prediction (Reinforcement Learning style)
 -  Simple HTML interface for interaction
 -  FastAPI-based backend
@@ -24,7 +24,7 @@ An AI-powered metadata extractor that supports text, transcript, and image URL i
 1. **Clone the repo:**
 
 ```bash
-git clone https://github.com/yourusername/rl_metadata_agent.git
+git clone https://github.com/sanikapadme/rl_metadata_agent.git
 cd rl_metadata_agent
 ```
 
