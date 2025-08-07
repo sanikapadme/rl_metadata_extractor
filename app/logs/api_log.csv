@@ -1,0 +1,183 @@
+timestamp,event_type,text,tags,sentiment,reward
+2025-08-04T15:22:54.246297,extract,"Learn Python and AI from this complete beginner guide.
+","Beginner Guide,Python,AI",POSITIVE,
+2025-08-04T15:22:56.897562,extract,"Learn Python and AI from this complete beginner guide.
+","Beginner Guide,Python,AI",POSITIVE,
+2025-08-04T15:23:00.225223,feedback,"Learn Python and AI from this complete beginner guide.
+","Beginner Guide,Python,AI",,1
+2025-08-06T18:08:06.495627,extract,ai is begiiners guide,"AI,Beginner Guide,Positive",NEGATIVE,
+2025-08-06T18:08:06.495730,extract,ai is begiiners guide,"AI,Beginner Guide,Positive",NEGATIVE,
+2025-08-06T18:08:06.495921,extract,ai is begiiners guide,"AI,Beginner Guide,Positive",NEGATIVE,
+2025-08-06T18:08:58.012893,extract,"This is a beginner guide to AI and Python.
+","Beginner Guide,AI,Python",POSITIVE,
+2025-08-06T18:09:05.047537,extract,"This is a beginner guide to AI and Python.
+","Beginner Guide,AI,Python",POSITIVE,
+2025-08-06T18:09:06.271353,extract,"This is a beginner guide to AI and Python.
+","Beginner Guide,AI,Python",POSITIVE,
+2025-08-06T18:09:07.407251,extract,"This is a beginner guide to AI and Python.
+","Beginner Guide,AI,Python",POSITIVE,
+2025-08-06T18:09:09.464414,extract,"This is a beginner guide to AI and Python.
+","Beginner Guide,AI,Python",POSITIVE,
+2025-08-06T18:09:10.178665,extract,"This is a beginner guide to AI and Python.
+","Beginner Guide,AI,Python",POSITIVE,
+2025-08-06T18:09:16.741568,extract,"This is a beginner guide to AI and Python.
+","Beginner Guide,AI,Python",POSITIVE,
+2025-08-06T18:09:18.785666,extract,"This is a beginner guide to AI and Python.
+","Beginner Guide,AI,Python",POSITIVE,
+2025-08-06T18:09:19.084079,extract,"This is a beginner guide to AI and Python.
+","Beginner Guide,AI,Python",POSITIVE,
+2025-08-06T18:10:07.642155,extract,This is a beginner guide to AI and Python,"Beginner Guide,AI,Tutorial",POSITIVE,
+2025-08-06T18:15:19.195090,extract,This is a beginner guide to AI and Python,"Beginner Guide,AI,Tutorial",POSITIVE,
+2025-08-06T18:15:25.742751,extract,This is a beginner guide to AI and Python,"Beginner Guide,AI,Tutorial",POSITIVE,
+2025-08-06T18:15:33.421589,extract,This is a beginner guide to AI and Python,"Beginner Guide,AI,Tutorial",POSITIVE,
+2025-08-06T18:16:00.461567,extract,This is a beginner guide to AI and Python,"Beginner Guide,AI,Tutorial",POSITIVE,
+2025-08-06T18:16:00.576094,extract,This is a beginner guide to AI and Python,"Beginner Guide,AI,Tutorial",POSITIVE,
+2025-08-06T18:16:00.984080,extract,This is a beginner guide to AI and Python,"Beginner Guide,AI,Tutorial",POSITIVE,
+2025-08-06T18:16:02.791250,extract,This is a beginner guide to AI and Python,"Beginner Guide,AI,Tutorial",POSITIVE,
+2025-08-06T18:16:03.283850,extract,This is a beginner guide to AI and Python,"Beginner Guide,AI,Tutorial",POSITIVE,
+2025-08-06T18:16:05.159131,extract,This is a beginner guide to AI and Python,"Beginner Guide,AI,Tutorial",POSITIVE,
+2025-08-06T19:56:29.118689,extract,This is a beginner guide to AI and Python,"Beginner Guide,AI,Tutorial",POSITIVE,
+2025-08-06T19:57:25.883881,extract,https://tse4.mm.bing.net/th/id/OIP.-OPlR_eRVYNy5IbdXCW5rwHaDt?pid=Api&P=0&h=180,"Beginner Guide,Interview,Video",POSITIVE,
+2025-08-06T19:58:07.696774,extract,https://tse4.mm.bing.net/th/id/OIP.-OPlR_eRVYNy5IbdXCW5rwHaDt?pid=Api&P=0&h=180,"Beginner Guide,Interview,Video",POSITIVE,
+2025-08-06T19:58:28.115209,extract,https://tse4.mm.bing.net/th/id/OIP.-OPlR_eRVYNy5IbdXCW5rwHaDt?pid=Api&P=0&h=180,"Beginner Guide,Interview,Video",POSITIVE,
+2025-08-06T19:58:37.888618,extract,https://tse4.mm.bing.net/th/id/OIP.-OPlR_eRVYNy5IbdXCW5rwHaDt?pid=Api&P=0&h=180,"Beginner Guide,Interview,Video",POSITIVE,
+2025-08-06T19:59:27.966589,extract,https://assets.nst.com.my/images/articles/BOTSimagen_NSTfield_image_socialmedia.var_1653879910.jpg,"Video,Positive,Beginner Guide",POSITIVE,
+2025-08-06T19:59:46.571721,extract,https://assets.nst.com.my/images/articles/BOTSimagen_NSTfield_image_socialmedia.var_1653879910.jpg,"Video,Positive,Beginner Guide",POSITIVE,
+2025-08-06T19:59:50.087087,extract,https://assets.nst.com.my/images/articles/BOTSimagen_NSTfield_image_socialmedia.var_1653879910.jpg,"Video,Positive,Beginner Guide",POSITIVE,
+2025-08-06T19:59:50.283127,extract,https://assets.nst.com.my/images/articles/BOTSimagen_NSTfield_image_socialmedia.var_1653879910.jpg,"Video,Positive,Beginner Guide",POSITIVE,
+2025-08-06T19:59:56.065219,extract,https://assets.nst.com.my/images/articles/BOTSimagen_NSTfield_image_socialmedia.var_1653879910.jpg,"Video,Positive,Beginner Guide",POSITIVE,
+2025-08-06T19:59:56.079441,extract,https://assets.nst.com.my/images/articles/BOTSimagen_NSTfield_image_socialmedia.var_1653879910.jpg,"Video,Positive,Beginner Guide",POSITIVE,
+2025-08-06T20:00:16.916773,extract,https://assets.nst.com.my/images/articles/BOTSimagen_NSTfield_image_socialmedia.var_1653879910.jpg,"Video,Positive,Beginner Guide",POSITIVE,
+2025-08-06T20:00:30.838981,extract,https://assets.nst.com.my/images/articles/BOTSimagen_NSTfield_image_socialmedia.var_1653879910.jpg,"Video,Positive,Beginner Guide",POSITIVE,
+2025-08-06T20:00:33.739248,extract,https://assets.nst.com.my/images/articles/BOTSimagen_NSTfield_image_socialmedia.var_1653879910.jpg,"Video,Positive,Beginner Guide",POSITIVE,
+2025-08-06T20:00:33.907893,extract,https://assets.nst.com.my/images/articles/BOTSimagen_NSTfield_image_socialmedia.var_1653879910.jpg,"Video,Positive,Beginner Guide",POSITIVE,
+2025-08-06T20:00:49.947986,extract,https://assets.nst.com.my/images/articles/BOTSimagen_NSTfield_image_socialmedia.var_1653879910.jpg,"Video,Positive,Beginner Guide",POSITIVE,
+2025-08-06T20:00:53.744662,extract,https://assets.nst.com.my/images/articles/BOTSimagen_NSTfield_image_socialmedia.var_1653879910.jpg,"Video,Positive,Beginner Guide",POSITIVE,
+2025-08-06T20:01:15.368986,extract,https://assets.nst.com.my/images/articles/BOTSimagen_NSTfield_image_socialmedia.var_1653879910.jpg,"Video,Positive,Beginner Guide",POSITIVE,
+2025-08-06T20:01:39.530762,extract,https://assets.nst.com.my/images/articles/BOTSimagen_NSTfield_image_socialmedia.var_1653879910.jpg,"Video,Positive,Beginner Guide",POSITIVE,
+2025-08-06T20:01:43.901774,extract,https://assets.nst.com.my/images/articles/BOTSimagen_NSTfield_image_socialmedia.var_1653879910.jpg,"Video,Positive,Beginner Guide",POSITIVE,
+2025-08-06T20:01:45.369568,extract,https://assets.nst.com.my/images/articles/BOTSimagen_NSTfield_image_socialmedia.var_1653879910.jpg,"Video,Positive,Beginner Guide",POSITIVE,
+2025-08-06T20:02:03.020748,extract,https://assets.nst.com.my/images/articles/BOTSimagen_NSTfield_image_socialmedia.var_1653879910.jpg,"Video,Positive,Beginner Guide",POSITIVE,
+2025-08-06T20:02:07.049259,extract,https://assets.nst.com.my/images/articles/BOTSimagen_NSTfield_image_socialmedia.var_1653879910.jpg,"Video,Positive,Beginner Guide",POSITIVE,
+2025-08-06T20:02:22.516202,extract,https://assets.nst.com.my/images/articles/BOTSimagen_NSTfield_image_socialmedia.var_1653879910.jpg,"Video,Positive,Beginner Guide",POSITIVE,
+2025-08-06T20:02:37.431226,extract,https://assets.nst.com.my/images/articles/BOTSimagen_NSTfield_image_socialmedia.var_1653879910.jpg,"Video,Positive,Beginner Guide",POSITIVE,
+2025-08-06T20:02:41.971029,extract,https://assets.nst.com.my/images/articles/BOTSimagen_NSTfield_image_socialmedia.var_1653879910.jpg,"Video,Positive,Beginner Guide",POSITIVE,
+2025-08-06T20:02:43.638164,extract,https://assets.nst.com.my/images/articles/BOTSimagen_NSTfield_image_socialmedia.var_1653879910.jpg,"Video,Positive,Beginner Guide",POSITIVE,
+2025-08-06T20:03:01.227517,extract,https://assets.nst.com.my/images/articles/BOTSimagen_NSTfield_image_socialmedia.var_1653879910.jpg,"Video,Positive,Beginner Guide",POSITIVE,
+2025-08-06T20:03:03.901883,extract,https://assets.nst.com.my/images/articles/BOTSimagen_NSTfield_image_socialmedia.var_1653879910.jpg,"Video,Positive,Beginner Guide",POSITIVE,
+2025-08-06T20:03:09.034371,extract,https://assets.nst.com.my/images/articles/BOTSimagen_NSTfield_image_socialmedia.var_1653879910.jpg,"Video,Positive,Beginner Guide",POSITIVE,
+2025-08-06T20:03:14.252789,extract,https://assets.nst.com.my/images/articles/BOTSimagen_NSTfield_image_socialmedia.var_1653879910.jpg,"Video,Positive,Beginner Guide",POSITIVE,
+2025-08-06T20:03:16.144998,extract,https://assets.nst.com.my/images/articles/BOTSimagen_NSTfield_image_socialmedia.var_1653879910.jpg,"Video,Positive,Beginner Guide",POSITIVE,
+2025-08-06T20:04:03.722884,extract,"Python is a powerful programming language that's great for beginners and experts alike. This tutorial introduces the basics of Python and how it can be used in AI applications.
+","Python,Tutorial,AI",POSITIVE,
+2025-08-06T20:04:22.324695,feedback,"Python is a powerful programming language that's great for beginners and experts alike. This tutorial introduces the basics of Python and how it can be used in AI applications.
+","Python,Tutorial,AI",,1
+2025-08-06T20:42:04.581563,extract,"This is a beginner’s guide to Artificial Intelligence and Python. It covers the fundamentals and walks you through creating your first AI model.
+","Beginner Guide,AI,Python",POSITIVE,
+2025-08-06T20:42:17.795040,feedback,"This is a beginner’s guide to Artificial Intelligence and Python. It covers the fundamentals and walks you through creating your first AI model.
+","Beginner Guide,AI,Python",,1
+2025-08-06T20:42:51.887455,extract,"I found the tutorial very confusing and hard to follow. The explanations were vague and the code didn’t work as expected.
+
+","Tutorial,Beginner Guide,Python",NEGATIVE,
+2025-08-06T20:42:57.339749,feedback,"I found the tutorial very confusing and hard to follow. The explanations were vague and the code didn’t work as expected.
+
+","Tutorial,Beginner Guide,Python",,1
+2025-08-06T20:44:17.294525,extract,"In this blog, we explore how generative AI models like GPT-4 are transforming industries by automating content creation and providing intelligent insights.
+
+","AI,Blog,Video",POSITIVE,
+2025-08-06T22:10:56.569596,extract,"This is a simple guide to AI and Python for beginners.
+","Beginner Guide,AI,Tutorial",POSITIVE,
+2025-08-06T22:11:08.826276,feedback,"This is a simple guide to AI and Python for beginners.
+","Beginner Guide,AI,Tutorial",,1
+2025-08-06T22:16:33.741167,extract,"Python is one of the most popular programming languages in the world. It is widely used in AI, data science, and web development. This beginner-friendly tutorial covers variables, loops, and functions.
+
+","Python,Tutorial,Beginner Guide",POSITIVE,
+2025-08-06T22:17:04.852424,extract,"Watch this 5-minute video to learn the basics of Python and how to build your first AI chatbot using Hugging Face Transformers.
+
+
+","Video,AI,Python",NEGATIVE,
+2025-08-06T22:17:35.932298,extract,"I finally launched my first app after months of hard work. Feeling proud and super excited for what's next! 🚀
+
+
+
+","Positive,Video,Interview",POSITIVE,
+2025-08-06T22:17:57.318664,extract,"I finally launched my first app after months of hard work. Feeling proud and super excited for what's next! 🚀
+
+
+
+","Positive,Video,Interview",POSITIVE,
+2025-08-06T22:18:02.032879,feedback,"I finally launched my first app after months of hard work. Feeling proud and super excited for what's next! 🚀
+
+
+
+","Positive,Video,Interview",,-1
+2025-08-06T22:18:27.809852,extract,"In an exclusive interview with Elon Musk, he discussed the future of AI, space exploration, and Neuralink. He emphasized the importance of responsible innovation.
+
+
+
+","Interview,AI,Video",POSITIVE,
+2025-08-06T22:18:37.385547,feedback,"In an exclusive interview with Elon Musk, he discussed the future of AI, space exploration, and Neuralink. He emphasized the importance of responsible innovation.
+
+
+
+","Interview,AI,Video",,1
+2025-08-07T11:39:19.263362,extract,"In an exclusive interview with Elon Musk, he discussed the future of AI, space exploration, and Neuralink. He emphasized the importance of responsible innovation.
+
+
+
+","Interview,AI,Video",POSITIVE,
+2025-08-07T12:21:03.232129,extract,"Python is one of the most popular programming languages in the world. It is widely used in AI, data science, and web development. This beginner-friendly tutorial covers variables, loops, and functions.
+","Python,Tutorial,Beginner Guide",POSITIVE,
+2025-08-07T12:21:08.596757,feedback,"Python is one of the most popular programming languages in the world. It is widely used in AI, data science, and web development. This beginner-friendly tutorial covers variables, loops, and functions.
+","Python,Tutorial,Beginner Guide",,1
+2025-08-07T12:22:16.511723,extract,"Host: So John, what inspired you to start working with deep learning?
+Guest: I was fascinated by the idea of creating systems that can learn from data just like humans. Once I saw the power of neural networks, I never looked back.
+
+","Interview,AI,Video",POSITIVE,
+2025-08-07T12:23:13.255432,extract,"You don’t need to have it all figured out. Progress comes from taking one step at a time. Stay curious, keep learning, and never give up on your goals.
+
+","Beginner Guide,Positive,Blog",POSITIVE,
+2025-08-07T12:24:10.567948,extract,"In this video, I’ll show you how to paint a serene mountain landscape using acrylics. We’ll start with the sky and work our way down to the foreground details.
+
+","Video,Art,Beginner Guide",POSITIVE,
+2025-08-07T13:13:13.034015,extract,https://upload.wikimedia.org/wikipedia/commons/9/9a/Pug_600.jpg,"Beginner Guide,Positive,Video",NEGATIVE,
+2025-08-07T13:17:25.986900,extract,"Artificial Intelligence is transforming industries. This beginner-friendly guide explains how Python is used to create intelligent systems like chatbots, recommendation engines, and self-driving cars.
+","Beginner Guide,Python,AI",POSITIVE,
+2025-08-07T13:21:57.829368,extract,https://upload.wikimedia.org/wikipedia/commons/9/9a/Pug_600.jpg,"Beginner Guide,Positive,Video",NEGATIVE,
+2025-08-07T13:28:26.916846,extract,https://upload.wikimedia.org/wikipedia/commons/9/9a/Pug_600.jpg,"Beginner Guide,Positive,Video",NEGATIVE,
+2025-08-07T13:36:12.512897,extract,https://upload.wikimedia.org/wikipedia/commons/9/9a/Pug_600.jpg,"Beginner Guide,Positive,Video",NEGATIVE,
+2025-08-07T13:36:38.111535,extract,https://upload.wikimedia.org/wikipedia/commons/9/9a/Pug_600.jpg,"Beginner Guide,Positive,Video",NEGATIVE,
+2025-08-07T13:36:48.573764,extract,https://upload.wikimedia.org/wikipedia/commons/9/9a/Pug_600.jpg,"Beginner Guide,Positive,Video",NEGATIVE,
+2025-08-07T14:09:29.724566,extract,https://upload.wikimedia.org/wikipedia/commons/9/9a/Pug_600.jpg,"Beginner Guide,Positive,Video",NEGATIVE,
+2025-08-07T14:09:42.647599,extract,https://upload.wikimedia.org/wikipedia/commons/9/9a/Pug_600.jpg,"Beginner Guide,Positive,Video",NEGATIVE,
+2025-08-07T14:09:51.976075,extract,https://upload.wikimedia.org/wikipedia/commons/9/9a/Pug_600.jpg,"Beginner Guide,Positive,Video",NEGATIVE,
+2025-08-07T14:11:25.542129,extract,https://upload.wikimedia.org/wikipedia/commons/9/9a/Pug_600.jpg,"Beginner Guide,Positive,Video",NEGATIVE,
+2025-08-07T14:11:47.021848,extract,https://upload.wikimedia.org/wikipedia/commons/9/9a/Pug_600.jpg,"Beginner Guide,Positive,Video",NEGATIVE,
+2025-08-07T14:11:47.643483,extract,https://upload.wikimedia.org/wikipedia/commons/9/9a/Pug_600.jpg,"Beginner Guide,Positive,Video",NEGATIVE,
+2025-08-07T14:12:52.443679,extract,http://pluspng.com/img-png/images-owls-png-hd-owl-free-download-png-png-image-485.png,"Video,Art,Positive",POSITIVE,
+2025-08-07T14:18:31.793892,extract,http://pluspng.com/img-png/images-owls-png-hd-owl-free-download-png-png-image-485.png,"Video,Art,Positive",POSITIVE,
+2025-08-07T14:18:59.361946,extract,http://pluspng.com/img-png/images-owls-png-hd-owl-free-download-png-png-image-485.png,"Video,Art,Positive",POSITIVE,
+2025-08-07T14:19:09.183921,feedback,http://pluspng.com/img-png/images-owls-png-hd-owl-free-download-png-png-image-485.png,"Video,Art,Positive",,1
+2025-08-07T14:24:29.845427,extract,http://pluspng.com/img-png/images-owls-png-hd-owl-free-download-png-png-image-485.png,"Video,Art,Positive",POSITIVE,
+2025-08-07T14:30:58.115486,extract,Learn Python and AI with this beginner-friendly tutorial. We explore how artificial intelligence is transforming the world.,"Beginner Guide,Tutorial,AI",POSITIVE,
+2025-08-07T14:31:27.153651,extract,"In a recent interview, Elon Musk spoke about the risks and rewards of artificial general intelligence (AGI).","Interview,AI,Video",POSITIVE,
+2025-08-07T14:32:26.492097,extract,https://upload.wikimedia.org/wikipedia/commons/9/9a/Pug_600.jpg,"Beginner Guide,Positive,Video",NEGATIVE,
+2025-08-07T14:33:42.204822,extract,https://images.rawpixel.com/image_png_800/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIzLTA5L3Jhd3BpeGVsX29mZmljZV8yOF9mZW1hbGVfbWluaW1hbF9yb2JvdF9mYWNlX29uX2RhcmtfYmFja2dyb3VuZF81ZDM3YjhlNy04MjRkLTQ0NWUtYjZjYy1hZmJkMDI3ZTE1NmYucG5n.png,"AI,Video,Positive",POSITIVE,
+2025-08-07T14:37:19.736694,extract,"Artificial Intelligence (AI) is no longer a futuristic concept—it is already here, shaping the way we live and work. From voice assistants like Siri and Alexa to personalized recommendations on Netflix and Amazon, AI technologies have integrated seamlessly into our daily lives.
+
+One of the most significant advancements in AI is in the field of Natural Language Processing (NLP). NLP enables machines to understand and generate human language. This is particularly useful for applications such as automated customer support, content generation, and real-time translation services.
+
+Another area that is gaining traction is computer vision. With the help of deep learning algorithms, AI systems can now identify faces, diagnose medical images, and even monitor traffic conditions in real-time. These innovations have implications in security, healthcare, and urban development.
+
+However, with these advancements come ethical challenges. Issues related to data privacy, algorithmic bias, and job displacement are raising concerns among researchers and the public. It is crucial that governments, corporations, and communities come together to establish guidelines for responsible AI development and deployment.
+
+In the future, we can expect AI to play a larger role in decision-making, from financial modeling to criminal justice systems. The key to sustainable integration lies in transparency, explainability, and inclusive design. By focusing on these principles, AI can be a force for good—one that augments human intelligence rather than replaces it.","AI,Interview,Beginner Guide",POSITIVE,
+2025-08-07T14:37:35.512124,feedback,"Artificial Intelligence (AI) is no longer a futuristic concept—it is already here, shaping the way we live and work. From voice assistants like Siri and Alexa to personalized recommendations on Netflix and Amazon, AI technologies have integrated seamlessly into our daily lives.
+
+One of the most significant advancements in AI is in the field of Natural Language Processing (NLP). NLP enables machines to understand and generate human language. This is particularly useful for applications such as automated customer support, content generation, and real-time translation services.
+
+Another area that is gaining traction is computer vision. With the help of deep learning algorithms, AI systems can now identify faces, diagnose medical images, and even monitor traffic conditions in real-time. These innovations have implications in security, healthcare, and urban development.
+
+However, with these advancements come ethical challenges. Issues related to data privacy, algorithmic bias, and job displacement are raising concerns among researchers and the public. It is crucial that governments, corporations, and communities come together to establish guidelines for responsible AI development and deployment.
+
+In the future, we can expect AI to play a larger role in decision-making, from financial modeling to criminal justice systems. The key to sustainable integration lies in transparency, explainability, and inclusive design. By focusing on these principles, AI can be a force for good—one that augments human intelligence rather than replaces it.","AI,Interview,Beginner Guide",,-1

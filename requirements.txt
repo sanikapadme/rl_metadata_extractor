@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+transformers
+torch
+spacy
+Pillow
+requests
+jinja2
